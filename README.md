@@ -10,7 +10,8 @@ If the Viking is illuminated continuously, sh*t has hit the fan (or one of your 
 ------------------------------------------------------------------------
 
 
-Input wiring: Geiger counter active-low pulse output → INPUT_PIN
+Input wiring: 
+- Geiger counter active-low pulse output → INPUT_PIN
 
 Output wiring: 
 - UV LED (+) → Positive Power Supply (via your current-limiting resistor).
