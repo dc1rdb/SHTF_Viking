@@ -6,3 +6,14 @@ After getting a beautiful uranium glass Viking figurine from uranshop.cz (specia
 At normal background radiation levels, the Viking irregularly flashes green a few times per minute.
 
 If the Viking is illuminated continuously, sh*t has hit the fan (or one of your "friends" may have placed some rather spicy uranium ore nearby).
+
+------------------------------------------------------------------------
+
+
+Input wiring: Geiger counter active-low pulse output → INPUT_PIN
+
+Output wiring: 
+- UV LED (+) → Positive Power Supply (via your current-limiting resistor).
+- UV LED (-) → IRLZ34N Drain (Center pin).
+- IRLZ34N Source (Right pin) → Common GND.
+- IRLZ34N Gate (Left pin) → 220 Ω resistor → OUTPUT_PIN.
