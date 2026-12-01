@@ -3,8 +3,8 @@
 Geiger counter pulses illuminating a uranium glass figurine
 
 After getting a beautiful uranium glass Viking figurine from uranshop.cz (special thanks to Tonda and Radek),
-I came up with this little project. I t consists of a readily available and inexpensive Geiger counter module 
-from DFRobot (any other Geiger counter will work, too) and an ESP8255 Node MCU for pulse processing and driving 
+I came up with this little project. It consists of a readily available and inexpensive Geiger counter module 
+from DFRobot (any other Geiger counter will work, too) and an ESP8266 Node MCU for pulse processing and driving 
 a UV LED through an IRLZ34N MOSFET to illuminate the figurine.
 
 At normal background radiation levels, the Viking irregularly flashes green a few times per minute.
